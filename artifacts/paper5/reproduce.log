@@ -1,0 +1,215 @@
+
+============================================================
+  STEP: Figure 1: Phase space map
+  Script: p5_fig_phase_space.py
+============================================================
+Computing E.coli model-level E...
+  E.coli C_max = 0.962492
+  pos_10_1: S=0.503, E=+0.841 (n=94)
+  pos_10_2: S=0.480, E=-0.688 (n=82)
+  pos_10_4: S=0.470, E=-0.722 (n=89)
+  pos_10_5: S=0.442, E=-0.872 (n=86)
+  pos_10_6: S=0.445, E=-0.655 (n=86)
+  pos_11_1: S=0.419, E=-0.653 (n=84)
+  pos_11_3: S=0.446, E=-0.659 (n=86)
+  pos_11_4: S=0.457, E=+0.689 (n=78)
+  pos_12_1: S=0.478, E=-0.399 (n=79)
+  pos_12_2: S=0.470, E=-0.721 (n=100)
+  pos_13_1: S=0.428, E=-0.554 (n=110)
+  pos_13_3: S=0.423, E=-0.943 (n=100)
+  pos_14_1: S=0.444, E=-0.637 (n=89)
+  pos_14_3: S=0.436, E=-0.784 (n=100)
+  pos_14_4: S=0.477, E=-0.701 (n=74)
+  pos_14_6: S=0.448, E=-0.865 (n=99)
+  pos_15_1: S=0.443, E=-0.428 (n=111)
+  pos_15_4: S=0.453, E=-0.817 (n=79)
+  pos_16_2: S=0.498, E=-0.642 (n=67)
+  pos_16_3: S=0.477, E=-0.759 (n=87)
+  pos_16_4: S=0.432, E=-0.870 (n=106)
+  pos_16_5: S=0.479, E=-0.306 (n=81)
+  pos_16_6: S=0.493, E=-0.151 (n=103)
+  pos_16_7: S=0.459, E=+0.052 (n=108)
+  pos_16_8: S=0.439, E=-0.385 (n=87)
+  pos_1_1: S=0.441, E=-0.473 (n=81)
+  pos_1_2: S=0.441, E=-0.930 (n=89)
+  pos_1_5: S=0.441, E=-0.801 (n=94)
+  pos_2_2: S=0.474, E=-0.380 (n=89)
+  pos_3_1: S=0.424, E=-0.135 (n=82)
+  pos_3_4: S=0.450, E=-0.811 (n=113)
+  pos_3_6: S=0.428, E=-0.720 (n=99)
+  pos_3_8: S=0.438, E=-0.749 (n=96)
+  pos_4_4: S=0.415, E=-0.877 (n=104)
+  pos_5_1: S=0.420, E=-0.797 (n=94)
+  pos_5_3: S=0.433, E=-0.850 (n=97)
+  pos_5_4: S=0.442, E=-0.941 (n=76)
+  pos_5_5: S=0.427, E=-0.964 (n=82)
+  pos_5_6: S=0.444, E=-0.582 (n=99)
+  pos_6_2: S=0.439, E=-0.811 (n=80)
+  pos_6_4: S=0.451, E=-0.807 (n=106)
+  pos_7_1: S=0.496, E=-0.857 (n=93)
+  pos_7_3: S=0.468, E=-0.300 (n=113)
+  pos_7_7: S=0.473, E=-0.946 (n=92)
+  pos_7_8: S=0.398, E=-0.628 (n=81)
+  pos_8_1: S=0.453, E=+0.389 (n=85)
+  pos_8_2: S=0.461, E=+0.439 (n=93)
+  pos_8_3: S=0.468, E=+0.258 (n=95)
+  pos_8_4: S=0.442, E=-0.355 (n=103)
+  pos_8_5: S=0.442, E=-0.697 (n=108)
+  pos_8_6: S=0.448, E=-0.401 (n=95)
+  pos_8_7: S=0.466, E=-0.293 (n=88)
+  pos_9_2: S=0.460, E=-0.002 (n=101)
+  pos_9_3: S=0.494, E=-0.438 (n=107)
+
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_phase_space.png
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_phase_space.pdf
+Looks like you are using a tranform that doesn't support FancyArrowPatch, using ax.annotate instead. The arrows might strike through texts. Increasing shrinkA in arrowprops might help.
+  OK: figures/fig_phase_space.pdf (41 KB)
+  OK: figures/fig_phase_space.png (278 KB)
+  PASS (4.6s)
+
+============================================================
+  STEP: Figure 2: Metallic scatter
+  Script: p5_fig_metallic_scatter.py
+============================================================
+Code C_max = 0.0015
+Llama baseline: 1000 rows
+Cohere baseline: 1000 rows
+
+Panel A: Llama (positive E)...
+Panel B: Cohere (negative E)...
+
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_metallic_scatter.png
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_metallic_scatter.pdf
+
+======================================================================
+FIT SUMMARIES
+======================================================================
+
+  Llama (positive):
+    E = +0.7443 per pair (500 pairs)
+    k = 14.7683, beta = -51.4622
+    t* = 9.1344
+    RMSE: metallic=2.9414, null=4.2762
+    Best null: const
+    AIC: metallic=1082.9, const=1455.1, slope=2219.6
+
+  Cohere (negative):
+    E = -0.7167 per pair (500 pairs)
+    k = 7.4729, beta = -13.8769
+    t* = 4.0263
+    RMSE: metallic=0.2722, null=0.1906
+    Best null: slope
+    AIC: metallic=-1297.3, const=-262.0, slope=-1655.7
+  OK: figures/fig_metallic_scatter.pdf (43 KB)
+  OK: figures/fig_metallic_scatter.png (424 KB)
+  PASS (2.4s)
+
+============================================================
+  STEP: Figure 3: Code steering
+  Script: p5_fig_code_steering.py
+============================================================
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_code_steering.png
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_code_steering.pdf
+
+==========================================================================================
+CORE STEERING TABLE — Code Domain, Local Frontier
+==========================================================================================
+Model                 S_base  S_conc      dS   E_base   E_conc       dE  null_b  null_c
+------------------------------------------------------------------------------------------
+Llama-3.3-70b         0.8740  0.8087 -0.0653  +0.7082  +1.2716  +0.5635   const   slope
+Mistral-small         0.8258  0.8201 -0.0057  -0.4943  -0.6669  -0.1726   slope   slope
+GPT-4.1               0.8078  0.8024 -0.0055  -0.1968  -0.1933  +0.0035   slope   slope
+Command-R             0.7916  0.7317 -0.0599  -0.6544  -1.0745  -0.4201   slope   slope
+Haiku                 0.7878      --      --  -0.3666       --       --   slope      --
+Sonnet-4.5            0.7666      --      --  -0.6323       --       --   slope      --
+  OK: figures/fig_code_steering.pdf (37 KB)
+  OK: figures/fig_code_steering.png (322 KB)
+  PASS (2.5s)
+
+============================================================
+  STEP: Figure 4: Upward steering
+  Script: p5_fig_upward_steering.py
+============================================================
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_upward_steering.png
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_upward_steering.pdf
+  OK: figures/fig_upward_steering.pdf (39 KB)
+  OK: figures/fig_upward_steering.png (279 KB)
+  PASS (2.5s)
+
+============================================================
+  STEP: Figure 5: Composability
+  Script: p5_fig_composability.py
+============================================================
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_composability.png
+Saved: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\figures\fig_composability.pdf
+
+==========================================================================================
+COMPOSABILITY TABLE — Code Domain, Local Frontier
+==========================================================================================
+Model            Scale          n  S_mean   S_sd   E_mean   E_sd  Frac+   k_mean
+------------------------------------------------------------------------------------------
+Llama-3.3-70b    full        1000  0.8740 0.0000  +0.6969 0.0000   100%   14.806
+Llama-3.3-70b    half         500  0.8740 0.0046  +0.4305 0.3597   100%   14.814
+Llama-3.3-70b    quarter      250  0.8740 0.0041  +0.3584 0.3601    75%   14.853
+Llama-3.3-70b    eighth       125  0.8740 0.0031  +0.2687 0.3147    75%   14.747
+
+GPT-4.1          full        1000  0.8078 0.0000  -0.1873 0.0000     0%    8.335
+GPT-4.1          half         500  0.8078 0.0033  -0.1363 0.2266    50%    8.361
+GPT-4.1          quarter      250  0.8078 0.0035  -0.2077 0.1001     0%    8.374
+GPT-4.1          eighth       125  0.8078 0.0038  -0.1942 0.3379    38%    8.345
+
+BOOTSTRAP PARAMETER STABILITY (Llama-3.3-70b, 50 resamples):
+  E_mean          = 0.5048
+  E_sd            = 0.3247
+  k_mean          = 14.9466
+  k_sd            = 0.6690
+  t_star_mean     = 9.2590
+  t_star_sd       = 0.5890
+  OK: figures/fig_composability.pdf (34 KB)
+  OK: figures/fig_composability.png (210 KB)
+  PASS (2.4s)
+
+  Copying figures to paper/figures/...
+  Copied: fig_phase_space.pdf
+  Copied: fig_metallic_scatter.pdf
+  Copied: fig_code_steering.pdf
+  Copied: fig_upward_steering.pdf
+  Copied: fig_composability.pdf
+
+============================================================
+  VERIFICATION: CSV artifacts
+============================================================
+  PASS: model_level_E/model_level_E_results.csv (rows=20/20, cols=18/18)
+  PASS: model_level_E/S_by_temperature.csv (rows=80/80, cols=8/8)
+  PASS: self_similarity/scale_nesting.csv (rows=30/30, cols=18/18)
+  PASS: self_similarity/parameter_stability.csv (rows=1/1, cols=9/9)
+  PASS: self_similarity/task_difficulty_nesting.csv (rows=6/6, cols=17/17)
+  PASS: self_similarity/cross_model_nesting.csv (rows=24/24, cols=16/16)
+  PASS: upward_steering/upward_steering_results.csv (rows=18/18, cols=14/14)
+
+============================================================
+  VERIFICATION: Figures
+============================================================
+  PASS: figures/fig_phase_space.pdf (41 KB)
+  PASS: figures/fig_metallic_scatter.pdf (43 KB)
+  PASS: figures/fig_code_steering.pdf (37 KB)
+  PASS: figures/fig_upward_steering.pdf (39 KB)
+  PASS: figures/fig_composability.pdf (34 KB)
+
+============================================================
+  SPOT CHECK: Paper numbers vs data
+============================================================
+  PASS: Llama code S=0.874
+  PASS: Llama code E=+0.71
+  PASS: Llama concise E=+1.27
+  PASS: Llama concise S=0.809
+  PASS: Bootstrap k=14.9
+  PASS: Bootstrap t*=9.26
+  PASS: Min dS=-0.37
+  PASS: Max dS=-0.03
+
+============================================================
+  RESULT: ALL PASSED
+  Total time: 14.4s
+  Log: C:\Users\mycal\brooks_holdings_work\eevrs_smc_kit\compression-physics-smc2026\artifacts\paper5\reproduce.log
+============================================================
