@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "paper": "Efficiency Engineering via Regime Steering (IEEE SMC 2026)",
+  "locked_config": {
+    "transform": "odds",
+    "pairings": 50,
+    "normalization": "domain_local",
+    "clamp_eps": 1e-9,
+    "regime_boundaries": {"slack_upper": 0.50, "intermediate_upper": 0.90}
+  },
+  "input_data": [
+    {
+      "path": "data/p5_wave2_code_with_intervention.csv",
+      "rows": 10000,
+      "description": "Code-domain LLM evaluation logs: 6 models x 4 temps x baseline+system_concise"
+    },
+    {
+      "path": "data/p5_wave2_code_calib.csv",
+      "rows": 20,
+      "description": "Code-domain calibration set for frontier locking"
+    },
+    {
+      "path": "data/p5_wave2_summ_with_intervention.csv",
+      "rows": 16000,
+      "description": "Summarization-domain LLM logs: 6 models + 5 upward-steering interventions"
+    },
+    {
+      "path": "data/p5_wave2_summ_calib.csv",
+      "rows": 20,
+      "description": "Summarization-domain calibration set for frontier locking"
+    },
+    {
+      "path": "data/ecoli_27C_log.csv",
+      "rows": 5000,
+      "description": "E. coli growth dynamics at 27C (54 spatial positions, biological control)"
+    },
+    {
+      "path": "data/ecoli_27C_calib.csv",
+      "rows": 54,
+      "description": "E. coli calibration set for frontier locking"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "model_level_E/model_level_E_results.csv",
+      "rows": 20,
+      "columns": 18,
+      "produced_by": "experiments/paper5/p5_model_level_E.py",
+      "description": "Model-level S and E for all model x domain x intervention combinations",
+      "paper_sections": ["Table 2", "Exp 1", "Exp 2", "Exp 3", "Abstract", "Conclusion"]
+    },
+    {
+      "path": "model_level_E/S_by_temperature.csv",
+      "rows": 80,
+      "columns": 8,
+      "produced_by": "experiments/paper5/p5_model_level_E.py",
+      "description": "Saturation S per model x domain x intervention x temperature",
+      "paper_sections": ["Figure 3 (Panel A)"]
+    },
+    {
+      "path": "self_similarity/scale_nesting.csv",
+      "rows": 30,
+      "columns": 18,
+      "produced_by": "experiments/paper5/p5_self_similarity.py",
+      "description": "S and E at full/half/quarter/eighth scales for Llama and GPT-4.1",
+      "paper_sections": ["Exp 5", "Figure 5"]
+    },
+    {
+      "path": "self_similarity/parameter_stability.csv",
+      "rows": 1,
+      "columns": 9,
+      "produced_by": "experiments/paper5/p5_self_similarity.py",
+      "description": "Bootstrap k, t* stability (50 resamples) for Llama code baseline",
+      "paper_sections": ["Exp 5", "Conclusion"]
+    },
+    {
+      "path": "self_similarity/task_difficulty_nesting.csv",
+      "rows": 6,
+      "columns": 17,
+      "produced_by": "experiments/paper5/p5_self_similarity.py",
+      "description": "S and E by task difficulty tercile (hard/medium/easy)"
+    },
+    {
+      "path": "self_similarity/cross_model_nesting.csv",
+      "rows": 24,
+      "columns": 16,
+      "produced_by": "experiments/paper5/p5_self_similarity.py",
+      "description": "Per-temperature regime placement across 6 code models"
+    },
+    {
+      "path": "upward_steering/upward_steering_results.csv",
+      "rows": 18,
+      "columns": 14,
+      "produced_by": "experiments/paper5/p5_analyze_upward.py",
+      "description": "S, E, mean_Y, mean_X for 3 summ models x (baseline + 5 interventions)",
+      "paper_sections": ["Exp 4", "Figure 4", "Abstract", "Conclusion"]
+    }
+  ],
+  "figures": [
+    {
+      "path": "figures/fig_phase_space.pdf",
+      "produced_by": "experiments/paper5/p5_fig_phase_space.py",
+      "description": "Three-domain (S, E) phase space map",
+      "paper_figure": "Figure 1"
+    },
+    {
+      "path": "figures/fig_metallic_scatter.pdf",
+      "produced_by": "experiments/paper5/p5_fig_metallic_scatter.py",
+      "description": "Metallic scatter (t_n, t_{n+1}) for Llama vs Command-R",
+      "paper_figure": "Figure 2"
+    },
+    {
+      "path": "figures/fig_code_steering.pdf",
+      "produced_by": "experiments/paper5/p5_fig_code_steering.py",
+      "description": "Code-domain S vs temp + model-level E bars",
+      "paper_figure": "Figure 3"
+    },
+    {
+      "path": "figures/fig_upward_steering.pdf",
+      "produced_by": "experiments/paper5/p5_fig_upward_steering.py",
+      "description": "Upward steering failure: delta-S bars + cost/quality scatter",
+      "paper_figure": "Figure 4"
+    },
+    {
+      "path": "figures/fig_composability.pdf",
+      "produced_by": "experiments/paper5/p5_fig_composability.py",
+      "description": "Composability: S stability + E attenuation under nesting",
+      "paper_figure": "Figure 5"
+    }
+  ]
+}
