@@ -116,10 +116,13 @@ def log(msg, file=None):
         file.flush()
 
 
-def check_prereqs():
-    """Verify Python version and required packages."""
+def check_prereqs(require_runtime_packages=True):
+    """Verify Python version and optionally required packages."""
     if sys.version_info < (3, 10):
         sys.exit(f"ERROR: Python >= 3.10 required (found {sys.version})")
+
+    if not require_runtime_packages:
+        return
 
     missing = []
     for pkg in ["numpy", "pandas", "matplotlib"]:
@@ -373,7 +376,7 @@ def main():
     print("  REPRODUCIBILITY KIT: Paper 5 (IEEE SMC 2026)")
     print("=" * 60)
 
-    check_prereqs()
+    check_prereqs(require_runtime_packages=not args.verify)
     check_input_data()
     print("  Prerequisites OK")
     print(f"  Root: {ROOT}")
